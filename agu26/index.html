@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  
+  
+  <title>HydroFROST · AGU26 poster H13J-1535 · Jinghao Zhang</title>
+  <meta name="description" content="HydroFROST uses a frozen language model to forecast river discharge at subseasonal to seasonal lead times. The model processes tokens representing hydrological records, then a probabilistic decoder translates its output into a distribution of possible river flows.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://jinghao-lab.com/agu26/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HydroFROST · AGU26 poster H13J-1535 · Jinghao Zhang">
+  <meta property="og:description" content="HydroFROST uses a frozen language model to forecast river discharge at subseasonal to seasonal lead times. The model processes tokens representing hydrological records, then a probabilistic decoder translates its output into a distribution of possible river flows.">
+  <meta property="og:url" content="https://jinghao-lab.com/agu26/">
+  <meta property="og:image" content="https://jinghao-lab.com/assets/img/jinghao-zhang.jpg">
+  <link rel="icon" type="image/jpeg" href="../assets/img/jinghao-zhang.jpg">
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/portfolio.css">
+  <script defer src="../assets/js/portfolio.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="masthead">
+    <div class="site-frame masthead-inner">
+      <a class="site-name" href="../">Jinghao Zhang</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-bars" aria-hidden="true"></span>Menu</button>
+      <nav id="primary-nav" aria-label="Main navigation">
+        
+        <a href="../">About</a><a href="../research/">Research</a><a href="../publications/">Publications</a><a href="../projects/">Projects</a><a href="../cv/">CV</a><a href="./" aria-current="page">AGU26</a>
+      </nav>
+    </div>
+  </header>
+  <div class="site-frame academic-layout">
+    
+
+
+
+<aside class="author-sidebar" aria-label="Author profile">
+  <div class="author-identity">
+    <img class="author-photo" src="../assets/img/jinghao-zhang.jpg" width="196" height="196" alt="Portrait of Jinghao Zhang">
+    <div class="author-bio"><p class="author-name">Jinghao Zhang</p><p>PhD student in Hydraulic Engineering<br>Tsinghua University</p></div>
+  </div>
+  <ul class="profile-links" aria-label="Location and academic profiles">
+    <li><span class="profile-icon pin" aria-hidden="true"></span><span>Beijing, China</span></li>
+    <li><span class="profile-icon github" aria-hidden="true"></span><a href="https://github.com/haoyuedangkong526-rgb">GitHub</a></li>
+    <li><span class="profile-icon scholar" aria-hidden="true"></span><a href="https://scholar.google.com/scholar?q=%22A+regime-specialized+mixture-of-experts+framework+with+event-driven+case%22+OR+%22Vegetation+changes+dominate+variability+in+precipitation+interception%22+OR+%22Modeling+Hydrologic%E2%80%93Economic+Interactions+for+Sustainable+Development%3A+A%22">Google Scholar search</a></li>
+    <li><span class="profile-icon orcid" aria-hidden="true"></span><a href="https://orcid.org/0009-0007-0130-0303">ORCID</a></li>
+  </ul>
+</aside>
+
+    <main class="article-column" id="main" tabindex="-1">
+<article class="event-page">
+  <h1>HydroFROST at AGU26</h1>
+  <p class="poster-title">HydroFROST: Frozen Reasoning Over Semantic Tokens as a Direct Numerical Predictor for Probabilistic Subseasonal to Seasonal Streamflow Forecasting Across Global Large-Sample Basins</p>
+  <ul class="poster-authors" aria-label="Poster authors"><li><strong>Jinghao Zhang</strong> (Tsinghua University)</li><li>Jiahua Wei (Tsinghua University)</li><li>Minglei Hou (Qinghai University)</li></ul>
+  <section><h2>Poster details</h2>
+    <dl class="schedule">
+      <dt>Poster</dt><dd>H13J-1535</dd>
+      <dt>Date</dt><dd><time datetime="2026-12-07T14:15:00-08:00">Monday, December 7, 2026</time></dd>
+      <dt>Time</dt><dd>2:15–5:45 PM PST</dd>
+      <dt>Location</dt><dd>Moscone Center South, Poster Hall (Hall ABC), San Francisco</dd>
+      <dt>Session</dt><dd><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/280067">H13J · Advances in Machine Learning for Earth Science: Observation, Modeling, and Applications II Poster</a></dd>
+    </dl>
+    <p class="page-tools"><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2097388">Official AGU abstract</a> <span aria-hidden="true">·</span> <a href="../assets/calendar/hydrofrost-agu26.ics" download>Add to calendar</a></p>
+  </section>
+  <section><h2>Research</h2><p>HydroFROST uses a frozen language model to forecast river discharge at subseasonal to seasonal lead times. The model processes tokens representing hydrological records, then a probabilistic decoder translates its output into a distribution of possible river flows.</p><dl class="method-list"><dt>Encode the basin</dt><dd>A trained encoder combines basin attributes, hydroclimate context and time series into a sequence of semantic tokens.</dd><dt>Run the frozen model</dt><dd>A Qwen language model processes these hydrological tokens with its backbone parameters held fixed.</dd><dt>Decode streamflow</dt><dd>A trained probabilistic decoder maps the output tokens to discharge relative to each basin’s seasonal climatology.</dd></dl></section>
+  <section><h2>Forecast skill</h2><p>The conference abstract reports continuous ranked probability score (CRPS) skill relative to climatology at two lead times. The study covers 176 globally distributed basins, six upper Yellow River basins and one withheld external basin.</p><ul><li>30-day lead · CRPS skill +0.062</li><li>90-day lead · CRPS skill +0.103</li></ul><p class="related-links"><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2097388">Read the full abstract</a></p></section>
+</article>
+</main>
+  </div>
+</body>
+</html>

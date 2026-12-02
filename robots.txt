@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jinghao-lab.com/sitemap.xml
